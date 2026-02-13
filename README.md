@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-[![Roshan's stats](https://github-readme-stats.vercel.app/api?username=frankuard)](https://github.com/anuraghazra/github-readme-stats)
+[![Roshan's stats](https://github-readme-stats.vercel.app/api?username=frankuard)]
